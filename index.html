@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<!-- Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akansha &amp; Sharan in “Four Years Later” — A Home Wedding in Mumbai</title>
+  <meta name="description" content="A Bollywood film-premiere wedding website concept for actor Akansha Ranjan Kapoor and filmmaker Sharan Sharma — a party at 38 Manhattan, a garden wedding at home in Mumbai, handwritten vows and a 3 am Maggi-and-fries supper." />
+  <meta name="author" content="Kaushik AI Labs" />
+  <meta name="theme-color" content="#120709" />
+  <link rel="author" href="humans.txt" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Yatra+One&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== Intro: film leader ===== -->
+  <div class="leader" id="leader" role="dialog" aria-modal="true" aria-labelledby="leaderTitle">
+    <div class="leader__grain" aria-hidden="true"></div>
+    <div class="leader__count" id="leaderCount" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="72"/><path d="M100 0 V200 M0 100 H200"/><path class="leader__sweep" id="leaderSweep" d="M100 100 L100 12 A88 88 0 0 1 100 12 Z"/></svg>
+      <span id="leaderNum">5</span>
+    </div>
+    <div class="cert" id="cert">
+      <p class="cert__k">Certificate of Exhibition</p>
+      <p class="cert__rating" aria-hidden="true">U</p>
+      <h1 class="cert__title" id="leaderTitle">Four Years Later</h1>
+      <p class="cert__hi" lang="hi">चार साल बाद</p>
+      <dl class="cert__grid">
+        <div><dt>Certified</dt><dd>Universal — for everyone who loves a love story</dd></div>
+        <div><dt>Running time</dt><dd>Four years, to the day</dd></div>
+        <div><dt>Language</dt><dd>Love (with subtitles)</dd></div>
+      </dl>
+      <button class="btn btn--gold" id="startShow" type="button">▶ Start the show</button>
+      <p class="cert__hint">Esc to skip · a parody certificate for a wedding website</p>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Akansha and Sharan, back to the top"><span>A</span><i>✦</i><span>S</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#trailer">Trailer</a>
+      <a href="#act1">Act I</a>
+      <a href="#act2">Act II</a>
+      <a href="#act3">Act III</a>
+      <a href="#act4">Act IV</a>
+      <a href="#bts">Behind the scenes</a>
+      <a href="#tickets">Tickets</a>
+      <a class="nav__cta" href="#rsvp">Book seats</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Poster hero ===== -->
+    <section class="hero" id="top">
+      <div class="marquee" aria-hidden="true"><span class="bulbs"></span></div>
+      <div class="hero__inner">
+        <div class="poster">
+          <img class="poster__bg" src="images/regal.jpg" alt="" width="1500" height="994" />
+          <div class="poster__body">
+            <p class="poster__presents">A Sharan Sharma production · in association with one very enthusiastic mutual friend</p>
+            <p class="poster__starring">Starring</p>
+            <h2 class="poster__names"><span>Akansha</span><span class="small">Ranjan Kapoor</span><em>&amp;</em><span>Sharan</span><span class="small">Sharma</span></h2>
+            <p class="poster__title">Four Years Later</p>
+            <p class="poster__hi" lang="hi">चार साल बाद</p>
+            <p class="poster__tag">“It was very us.”</p>
+            <ul class="pills">
+              <li>✅ Married · Mumbai</li>
+              <li>🎬 Actor × filmmaker</li>
+              <li>🏡 A home wedding</li>
+            </ul>
+            <div class="hero__cta">
+              <a class="btn btn--gold" href="#trailer">▶ Watch the trailer</a>
+              <a class="btn btn--ghost" href="#tickets">Get tickets</a>
+            </div>
+            <p class="billing">Costume design <b>Manish Malhotra · Arpita Mehta</b> · Live music <b>Bors Bey</b> · Soundtrack <b>“Angel”, Jack Johnson</b> · Locations <b>38 Manhattan, St. Regis Mumbai · The garden downstairs</b> · Midnight catering <b>Maggi &amp; French fries</b></p>
+          </div>
+        </div>
+      </div>
+      <p class="hero__credit">Regal Cinema, Mumbai (illustrative)</p>
+    </section>
+
+    <!-- ===== Countdown ===== -->
+    <section class="timer" aria-label="Wedding countdown — finished">
+      <p class="timer__label">Releasing in… <em>(release date not announced in the feature)</em></p>
+      <div class="countdown" id="countdown">
+        <div><span id="cdDays">000</span><small>days</small></div>
+        <div><span id="cdHours">00</span><small>hours</small></div>
+        <div><span id="cdMins">00</span><small>mins</small></div>
+        <div><span id="cdSecs">00</span><small>secs</small></div>
+      </div>
+      <p class="timer__done" id="cdDone"><span class="now">Now showing</span> The countdown is over — Akansha &amp; Sharan are married! 🎬</p>
+    </section>
+
+    <!-- ===== Trailer ===== -->
+    <section class="section section--dark" id="trailer">
+      <header class="sec-head">
+        <p class="kicker">Official trailer</p>
+        <h2>Coming soon to a garden near you</h2>
+      </header>
+      <div class="screen-wrap">
+        <div class="screen" id="screen" aria-live="polite">
+          <div class="screen__card" id="screenCard"><p class="screen__line">Press play.</p></div>
+          <div class="screen__bars" aria-hidden="true"></div>
+        </div>
+        <div class="player">
+          <button class="player__btn" id="playBtn" type="button" aria-label="Play trailer">▶</button>
+          <div class="player__bar"><span id="playBar"></span></div>
+          <span class="player__time mono" id="playTime">0:00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Act I ===== -->
+    <section class="section" id="act1">
+      <header class="sec-head">
+        <p class="kicker">Act I</p>
+        <h2>The meet-cute</h2>
+        <p class="lede"><q>It's my absolute favourite story to tell! Besides, Sharan keeps trying to make himself sound cooler than he was.</q> — Akansha</p>
+      </header>
+      <div class="act1">
+        <article class="scene">
+          <p class="scene__slug">Scene 1 · Int. a phone screen</p>
+          <div class="phone">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <div class="ig">
+              <div class="ig__top"><span class="ig__avatar" aria-hidden="true">SS</span><div><b>sharan.sharma</b><small>Filmmaker</small></div></div>
+              <p class="ig__friend">The mutual friend: <q>He thinks you're really cute. He really likes you.</q></p>
+              <button class="ig__follow" id="followBtn" type="button" aria-pressed="false">Follow back</button>
+              <p class="ig__thought" id="followThought" aria-live="polite"></p>
+            </div>
+          </div>
+        </article>
+        <article class="scene">
+          <p class="scene__slug">Scene 2 · Int. a birthday party · night</p>
+          <h3>The “swayamvar”</h3>
+          <p>Soon after, they were at the same birthday party — which enthusiastic friends jokingly declared was her <em>swayamvar</em>. Apparently the boys asked him to name any girl he liked.</p>
+          <div class="bubble-row">
+            <button class="btn btn--pink" id="nameBtn" type="button">“Name any girl you like…”</button>
+            <p class="bubble" id="nameBubble" aria-live="polite"></p>
+          </div>
+          <figure class="photo"><img src="images/popcorn.jpg" alt="A heap of fresh popcorn" width="1500" height="845" loading="lazy" /><figcaption>Grab popcorn (illustrative)</figcaption></figure>
+        </article>
+        <article class="scene scene--cut">
+          <p class="scene__slug">Scene 3 · The next three months</p>
+          <h3>Friends — or not?</h3>
+          <div class="cut" role="group" aria-label="Choose a version">
+            <button type="button" data-cut="theatrical" aria-pressed="true">Theatrical cut <small>her version</small></button>
+            <button type="button" data-cut="director" aria-pressed="false">Director's cut <small>his version</small></button>
+          </div>
+          <div class="cut__panel" id="cutPanel"></div>
+          <p class="small">Soon, they began dating. Exactly four years later, to the day, they got married.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Act II ===== -->
+    <section class="section section--night" id="act2">
+      <header class="sec-head">
+        <p class="kicker">Act II</p>
+        <h2>The proposal, in pyjamas</h2>
+        <p class="lede">A “birthday getaway” in Alibaug. She wanted a big bash; he kept being “not very nice” about her inviting friends. He had other plans. The night before the party, she was under a blanket in the middle of an allergy attack.</p>
+      </header>
+      <div class="room" id="room">
+        <div class="room__scene">
+          <div class="room__window" aria-hidden="true"><span class="moon"></span></div>
+          <div class="room__lamp" aria-hidden="true"><span class="glow"></span></div>
+          <div class="room__bed" aria-hidden="true"><span class="blanket"></span><span class="achoo" id="achoo">ACHOO!</span></div>
+          <div class="room__ring" id="ring" aria-hidden="true">💍</div>
+          <div class="now-playing" id="nowPlaying" aria-hidden="true">
+            <span class="eq"><i></i><i></i><i></i><i></i></span>
+            <span><b>Now playing</b> “Angel” — Jack Johnson</span>
+          </div>
+        </div>
+        <div class="room__ui">
+          <p class="room__line" id="roomLine" aria-live="polite">She, from under the blanket: <q>Switch off the light, switch off the light!</q></p>
+          <div class="room__btns">
+            <button class="btn btn--gold" id="lightBtn" type="button">Switch off the light</button>
+            <button class="btn btn--ghost" id="sneezeBtn" type="button">🤧 Sneeze</button>
+          </div>
+        </div>
+      </div>
+      <div class="duo">
+        <blockquote class="quote">“You hear all these grand proposal stories with musicians and big productions, and I just can't relate to them. I wanted it to be straight from the heart. Just the two of us in our safe space, in night suits and pyjamas.”<cite>— Sharan</cite></blockquote>
+        <figure class="photo"><img src="images/alibag.jpg" alt="A palm-lined road leading to Alibag beach" width="1500" height="1125" loading="lazy" /><figcaption>Alibaug (illustrative)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Act III ===== -->
+    <section class="section" id="act3">
+      <header class="sec-head">
+        <p class="kicker">Act III</p>
+        <h2>The premiere party</h2>
+        <p class="lede">The festivities began at 38 Manhattan, the intimate library-style venue atop St. Regis Mumbai. <q>It's all wood, chandeliers and open windows. It only fits about 120 people.</q></p>
+      </header>
+      <div class="costumes">
+        <article class="costume">
+          <span class="swatch" style="--c1:#d9a1a5;--c2:#f2d4d4" aria-hidden="true"></span>
+          <p class="costume__dept">Costume department · her</p>
+          <h3>Dusty pink, Manish Malhotra</h3>
+          <p>A strappy tube top and a shimmering floor-length fishtail skirt, with a skinny sheer dupatta. <q>I wanted to be romantic and feminine. I didn't want anything too loud.</q></p>
+        </article>
+        <article class="costume">
+          <span class="swatch" style="--c1:#6e1424;--c2:#111" aria-hidden="true"></span>
+          <p class="costume__dept">Costume department · him</p>
+          <h3>Burgundy, Manish Malhotra</h3>
+          <p>A burgundy ensemble with black trousers — one of three Manish Malhotra looks gifted to him by Karan Johar for the celebrations.</p>
+        </article>
+        <article class="costume costume--stat">
+          <p class="big mono">~120</p>
+          <p>guests: the venue's capacity, by her count</p>
+          <figure class="photo"><img src="images/marine-drive.jpg" alt="Evening crowds along Marine Drive, Mumbai" width="1500" height="844" loading="lazy" /><figcaption>Mumbai by night (illustrative)</figcaption></figure>
+        </article>
+      </div>
+
+      <div class="supper">
+        <div class="supper__clock">
+          <svg viewBox="0 0 200 200" class="clock" aria-hidden="true">
+            <circle cx="100" cy="100" r="92" class="clock__face"/>
+            <g class="clock__ticks" id="ticks"></g>
+            <line id="hourHand" x1="100" y1="100" x2="100" y2="56" class="clock__h"/>
+            <line id="minHand" x1="100" y1="100" x2="100" y2="30" class="clock__m"/>
+            <circle cx="100" cy="100" r="6" fill="#f5c84c"/>
+          </svg>
+          <p class="mono supper__time" id="clockTime">11:00 pm</p>
+        </div>
+        <div class="supper__menu">
+          <p class="kicker">Once the dancing was done</p>
+          <h3>The most important part of the evening</h3>
+          <p>The couple insists it was one of the most important parts of the night: a <b>3 am supper menu</b>.</p>
+          <button class="btn btn--pink" id="supperBtn" type="button">Fast-forward to 3 am</button>
+          <ul class="order" id="order" aria-live="polite">
+            <li><img src="images/maggi.jpg" alt="A plate of masala Maggi noodles" width="1125" height="1500" loading="lazy" /><span>Maggi</span></li>
+            <li><img src="images/fries.jpg" alt="A plate of golden fries" width="1500" height="1500" loading="lazy" /><span>French fries</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Act IV ===== -->
+    <section class="section section--red" id="act4">
+      <header class="sec-head">
+        <p class="kicker">Act IV · the main feature</p>
+        <h2>A wedding in the garden downstairs</h2>
+        <p class="lede">The next day: an intimate ceremony in the garden of their apartment building. <q>It was very us.</q></p>
+      </header>
+      <div class="act4">
+        <article class="callsheet">
+          <p class="callsheet__k mono">Call sheet · day 2 · Ext. the garden</p>
+          <ol class="shots" id="shots">
+            <li><label><input type="checkbox" /> <span>Handwritten vows</span></label></li>
+            <li><label><input type="checkbox" /> <span>Signing ceremony</span></label></li>
+            <li><label><input type="checkbox" /> <span>Speeches by loved ones</span></label></li>
+            <li><label><input type="checkbox" /> <span>Champagne toast</span></label></li>
+            <li><label><input type="checkbox" /> <span>Acoustic music</span></label></li>
+            <li><label><input type="checkbox" /> <span>Dinner</span></label></li>
+            <li><label><input type="checkbox" /> <span>Cake</span></label></li>
+          </ol>
+          <p class="callsheet__done" id="shotsDone" aria-live="polite">0 / 7 shots in the can</p>
+          <button class="btn btn--ghost btn--sm" id="wrapBtn" type="button">🎬 It's a wrap — tick all</button>
+        </article>
+
+        <div class="act4__right">
+          <article class="vows card-paper">
+            <h3>Handwritten vows</h3>
+            <p class="small">The vows were handwritten — their words aren't published. Write a line of your own:</p>
+            <label class="sr" for="vowInput">Your line</label>
+            <input id="vowInput" type="text" maxlength="80" placeholder="I promise to always share my fries…" />
+            <p class="vow-out" id="vowOut" aria-live="polite"></p>
+          </article>
+          <article class="register card-paper">
+            <h3>The signing</h3>
+            <p class="small">Sign the guest register with your finger or mouse:</p>
+            <canvas id="signPad" width="520" height="150" aria-label="Signature pad"></canvas>
+            <div class="register__btns">
+              <button class="btn btn--pink btn--sm" id="signDone" type="button">Sign</button>
+              <button class="btn btn--line btn--sm" id="signClear" type="button">Clear</button>
+            </div>
+            <p class="small" id="signMsg" aria-live="polite"></p>
+          </article>
+          <article class="toast card-paper">
+            <div class="glasses" id="glasses" aria-hidden="true"><span class="glass"></span><span class="glass"></span></div>
+            <button class="btn btn--gold btn--sm" id="toastBtn" type="button">🥂 Raise a toast</button>
+            <p class="small" id="toastCount" aria-live="polite">0 toasts raised</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="looks">
+        <article class="look">
+          <span class="swatch" style="--c1:#a3121f;--c2:#b8913a" aria-hidden="true"></span>
+          <h3>Her: a custom red sari, Arpita Mehta</h3>
+          <p>Vintage-inspired, with dull gold detailing, a printed blouse and a Banarasi stole.</p>
+        </article>
+        <article class="look">
+          <span class="swatch" style="--c1:#f3ecdc;--c2:#cdb98c" aria-hidden="true"></span>
+          <h3>Him: ivory kurta &amp; bundi</h3>
+          <p>An ivory kurta with a bundi jacket.</p>
+        </article>
+        <article class="look look--music">
+          <h3>Under a large tree: Bors Bey</h3>
+          <p>The musician sat with his guitar under a large tree and sang throughout the evening. She first heard him at Masaba Gupta's bridal shower — <q>Is Ed Sheeran singing?</q> — took his number and told him, <q>One day when I get married, I'm calling you.</q></p>
+          <p class="small">Soundtrack note: “Angel” by Jack Johnson — the proposal song — played again on her wedding day.</p>
+        </article>
+      </div>
+      <div class="strip">
+        <figure class="photo"><img src="images/banarasi.jpg" alt="A weaver at a handloom with red silk threads" width="1500" height="1000" loading="lazy" /><figcaption>Banarasi weaving (illustrative)</figcaption></figure>
+        <figure class="photo"><img src="images/champagne.jpg" alt="Flutes of champagne lined up on a table" width="1070" height="1500" loading="lazy" /><figcaption>Champagne toast (illustrative)</figcaption></figure>
+        <figure class="photo"><img src="images/guitar.jpg" alt="Close-up of hands playing a guitar" width="1500" height="1000" loading="lazy" /><figcaption>Live acoustic music (illustrative)</figcaption></figure>
+        <figure class="photo"><img src="images/pen.jpg" alt="A vintage fountain pen" width="1500" height="701" loading="lazy" /><figcaption>The signing (illustrative)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Behind the scenes ===== -->
+    <section class="section section--dark" id="bts">
+      <header class="sec-head">
+        <p class="kicker">Behind the scenes</p>
+        <h2>The dream team</h2>
+        <p class="lede"><q>People always say couples fight the most while planning a wedding. But I feel like we became a dream team.</q> — Akansha. <q>We were like co-founders of a startup.</q> — Sharan</p>
+      </header>
+      <div class="bts">
+        <div class="board">
+          <div class="board__col"><h3>The obstacles</h3><ul><li>Vendor meetings</li><li>Family opinions</li><li>Endless logistics</li></ul></div>
+          <div class="board__col"><h3>The system</h3><ul><li>Sneaky strategy sessions</li><li>Dividing responsibilities</li><li>Congratulating each other after every small victory</li></ul></div>
+        </div>
+        <div class="hi5">
+          <button class="hi5__btn" id="hi5Btn" type="button" aria-label="High-five">✋<span>✋</span></button>
+          <p class="hi5__line" id="hi5Line" aria-live="polite">Handle one small victory — then high-five.</p>
+          <p class="mono hi5__count" id="hi5Count">0 victories</p>
+        </div>
+      </div>
+      <div class="reviews">
+        <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“It was very us.”</blockquote><figcaption>— the bride</figcaption></figure>
+        <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“Now, I think we can handle just about anything.”</blockquote><figcaption>— the bride, again</figcaption></figure>
+        <figure class="review"><p class="stars" aria-label="5 stars">★★★★★</p><blockquote>“I thought we were well beyond friends.”</blockquote><figcaption>— the groom, on Act I</figcaption></figure>
+      </div>
+      <p class="note">“Reviews” are the couple's own words, as quoted in the feature.</p>
+    </section>
+
+    <!-- ===== Tickets (invitation) ===== -->
+    <section class="section" id="tickets">
+      <header class="sec-head">
+        <p class="kicker">The invitation</p>
+        <h2>Two shows. Admit one.</h2>
+        <p class="lede">Tear off the stub to open your ticket.</p>
+      </header>
+      <div class="tix">
+        <div class="ticket" id="ticket1">
+          <div class="ticket__main">
+            <p class="ticket__k mono">Show 1 · the premiere party</p>
+            <p class="ticket__title">Four Years Later</p>
+            <p class="ticket__names">Akansha Ranjan Kapoor &amp; Sharan Sharma</p>
+            <dl class="ticket__grid">
+              <div><dt>Venue</dt><dd>38 Manhattan, St. Regis Mumbai</dd></div>
+              <div><dt>Dress</dt><dd>Romantic, nothing too loud</dd></div>
+              <div><dt>Interval</dt><dd>3 am · Maggi &amp; fries</dd></div>
+            </dl>
+          </div>
+          <button class="ticket__stub" type="button" aria-pressed="false"><span>Admit one</span><small>tear here</small></button>
+        </div>
+        <div class="ticket ticket--red" id="ticket2">
+          <div class="ticket__main">
+            <p class="ticket__k mono">Show 2 · the main feature · the next day</p>
+            <p class="ticket__title">The Wedding</p>
+            <p class="ticket__names">Akansha Ranjan Kapoor &amp; Sharan Sharma</p>
+            <dl class="ticket__grid">
+              <div><dt>Venue</dt><dd>The garden of their apartment building, Mumbai</dd></div>
+              <div><dt>Programme</dt><dd>Vows · signing · speeches · toast · music · dinner · cake</dd></div>
+              <div><dt>Live</dt><dd>Bors Bey, under the big tree</dd></div>
+            </dl>
+          </div>
+          <button class="ticket__stub" type="button" aria-pressed="false"><span>Admit one</span><small>tear here</small></button>
+        </div>
+        <aside class="tix__aside">
+          <figure class="photo"><img src="images/old-ticket.jpg" alt="A vintage Maratha Mandir cinema ticket from Mumbai" width="400" height="334" loading="lazy" /><figcaption>A classic Mumbai cinema ticket — the inspiration</figcaption></figure>
+          <p class="note">Illustrative invitation: the feature doesn't reproduce an official invitation, and dates and times weren't reported.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== RSVP: seat booking ===== -->
+    <section class="section section--dark" id="rsvp">
+      <header class="sec-head">
+        <p class="kicker">RSVP</p>
+        <h2>Book your seat</h2>
+      </header>
+      <p class="closed-note">🎟️ <span lang="hi">हाउसफुल</span> · Housefull — RSVPs are closed; the show has played. The booking form is kept live so you can try it.</p>
+      <div class="booking">
+        <div class="hall">
+          <div class="hall__screen" aria-hidden="true">Screen this way</div>
+          <div class="seats" id="seats" role="group" aria-label="Choose a seat"></div>
+          <ul class="seat-key"><li><i class="k-free"></i>Free</li><li><i class="k-taken"></i>Taken</li><li><i class="k-you"></i>Yours</li><li><i class="k-couple"></i>Reserved for the couple</li></ul>
+        </div>
+        <form class="rsvp" id="rsvpForm" novalidate>
+          <p class="mono seat-pick" id="seatPick">Seat: none selected</p>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameError" />
+            <p class="error" id="nameError"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError" />
+            <p class="error" id="emailError"></p>
+          </div>
+          <fieldset class="field">
+            <legend>Shows</legend>
+            <label class="check"><input type="checkbox" name="shows" value="Premiere party" checked /> Premiere party</label>
+            <label class="check"><input type="checkbox" name="shows" value="Garden wedding" checked /> Garden wedding</label>
+            <label class="check"><input type="checkbox" name="shows" value="3 am Maggi" checked /> 3 am Maggi (essential)</label>
+          </fieldset>
+          <p class="error" id="seatError"></p>
+          <button class="btn btn--gold" type="submit">Book my seat</button>
+        </form>
+        <div class="eticket" id="rsvpThanks" hidden tabindex="-1">
+          <p class="mono eticket__k">E-ticket · Four Years Later</p>
+          <h3 id="etName">—</h3>
+          <dl class="eticket__grid">
+            <div><dt>Seat</dt><dd id="etSeat">—</dd></div>
+            <div><dt>Shows</dt><dd id="etShows">—</dd></div>
+          </dl>
+          <p class="small" id="etMsg"></p>
+          <button class="btn btn--ghost btn--sm" id="rsvpAgain" type="button">Change booking</button>
+        </div>
+      </div>
+      <div class="strip strip--3">
+        <figure class="photo"><img src="images/seats.jpg" alt="Rows of red cinema seats" width="1500" height="1000" loading="lazy" /><figcaption>Illustrative</figcaption></figure>
+        <figure class="photo"><img src="images/liberty.jpg" alt="The art deco Liberty Cinema in Mumbai" width="1500" height="1315" loading="lazy" /><figcaption>Liberty Cinema, Mumbai (illustrative)</figcaption></figure>
+        <figure class="photo"><img src="images/sealink.jpg" alt="The Bandra-Worli Sea Link at sunset" width="1500" height="850" loading="lazy" /><figcaption>Mumbai at sunset (illustrative)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== End credits ===== -->
+    <section class="section section--black" id="credits">
+      <header class="sec-head">
+        <p class="kicker">End credits</p>
+        <h2>Cast &amp; crew</h2>
+      </header>
+      <div class="roll" id="roll">
+        <div class="roll__inner">
+          <p><span>The bride</span><b>Akansha Ranjan Kapoor</b></p>
+          <p><span>The groom</span><b>Sharan Sharma</b></p>
+          <p><span>Matchmaker</span><b>A mutual friend</b></p>
+          <p><span>Supporting cast</span><b>The boys at the birthday party</b></p>
+          <p><span>Proposal location</span><b>Alibaug</b></p>
+          <p><span>Proposal soundtrack</span><b>“Angel” — Jack Johnson</b></p>
+          <p><span>Party venue</span><b>38 Manhattan, St. Regis Mumbai</b></p>
+          <p><span>Wedding venue</span><b>The garden downstairs</b></p>
+          <p><span>Costumes (party)</span><b>Manish Malhotra</b></p>
+          <p><span>Costumes (wedding)</span><b>Arpita Mehta</b></p>
+          <p><span>Live music</span><b>Bors Bey</b></p>
+          <p><span>3 am catering</span><b>Maggi &amp; French fries</b></p>
+          <p><span>Original photography</span><b>Naman Verma</b></p>
+          <p><span>Website</span><b>Kaushik AI Labs</b></p>
+          <p class="roll__end">No allergies were harmed in the making of this proposal.</p>
+        </div>
+      </div>
+      <details class="credits">
+        <summary>Photo credits &amp; sources</summary>
+        <p>Photographs are from Wikimedia Commons, used under the licences listed and resized for the web. They show places and things mentioned in the story and are illustrative — no photograph of the couple or their events is reproduced. Illustrations are original; the certificate is a parody and not an official document. The wedding photography in the original feature (© Naman Verma) can be seen in <a href="https://www.vogue.in/gallery/inside-akansha-ranjan-kapoor-and-sharan-sharmas-intimate-home-wedding-in-mumbai" target="_blank" rel="noopener">the Vogue India gallery</a>.</p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Regal_Cinema_Mumbai.jpg" target="_blank" rel="noopener">Regal Cinema Mumbai</a> — Rangan Datta Wiki, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Full_view_of_Liberty_Cinema,_Marine_Lines,_Mumbai.jpg" target="_blank" rel="noopener">Full view of Liberty Cinema, Marine Lines, Mumbai</a> — DesiBoy101, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_46_evening_at_Marine_Drive.jpg" target="_blank" rel="noopener">Mumbai 03-2016 46 evening at Marine Drive</a> — A.Savin, <a href="http://artlibre.org/licence/lal/en" target="_blank" rel="noopener">FAL</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bandra_worli_sea-link_at_sunset.jpg" target="_blank" rel="noopener">Bandra worli sea-link at sunset</a> — Capturedmumbai, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Alibag_Beach_-_panoramio.jpg" target="_blank" rel="noopener">Alibag Beach - panoramio</a> — Raman Patel, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Veg_Maggi_2.jpg" target="_blank" rel="noopener">Veg Maggi 2</a> — Gannu03, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Plate_of_chips_at_the_Chalet_Cafe,_Cowfold,_West_Sussex,_England.jpg" target="_blank" rel="noopener">Plate of chips at the Chalet Cafe, Cowfold, West Sussex, England</a> — Acabashi, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Toasting_Champagne.jpg" target="_blank" rel="noopener">Toasting Champagne</a> — Waldo Jaquith, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg" target="_blank" rel="noopener">Clapperboard, O2 film, September 2008</a> — Mattbr, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:35mm_film_negative_(6498606717).jpg" target="_blank" rel="noopener">35mm film negative (6498606717)</a> — DRs Kulturarvsprojekt from Copenhagen, Danmark, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Red_cinema_sits_(11285613595).jpg" target="_blank" rel="noopener">Red cinema sits (11285613595)</a> — reynermedia, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Popcorn_9.jpg" target="_blank" rel="noopener">Popcorn 9</a> — ViajeroExtraviado, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Man_playing_an_acoustic_brazilian_guitar_(Viol%C3%A3o)_on_Marco_Zero_Square,_Refice,_Pernambuco,_Brazil.jpg" target="_blank" rel="noopener">Man playing an acoustic brazilian guitar (Viol&#227;o) on Marco Zero Square, Refice, Pernambuco, Brazil</a> — Wilfredo Rodr&#237;guez (Wilfredor), <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Crafting_Tradition_The_Art_of_Weaving_at_Mirpur_Banarasi_Palli.jpg" target="_blank" rel="noopener">Crafting Tradition The Art of Weaving at Mirpur Banarasi Palli</a> — Masumcity, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Pen,_fountain_(AM_1957.27.1-5).jpg" target="_blank" rel="noopener">Pen, fountain (AM 1957.27.1-5)</a> — Unknown author, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Maratha_Mandir_film_ticket.jpg" target="_blank" rel="noopener">Maratha Mandir film ticket</a> — Maratha Mandir, Mumbai, Public domain</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <p class="site-footer__names">Akansha <span>&amp;</span> Sharan</p>
+      <p>“Four Years Later” · a home wedding in Mumbai</p>
+    </div>
+    <p class="site-footer__disclaimer">
+      Design concept inspired by the wedding of Akansha Ranjan Kapoor &amp; Sharan Sharma as featured in
+      <a href="https://www.vogue.in/gallery/inside-akansha-ranjan-kapoor-and-sharan-sharmas-intimate-home-wedding-in-mumbai" target="_blank" rel="noopener">Vogue India (11 July 2026)</a>.
+      Not affiliated with or endorsed by the couple, the venues, the designers or any film studio or certification board. Invitation wording, games and the trailer are illustrative.
+    </p>
+    <div class="site-footer__bottom">
+      <p>© 2026 Wedding website demo.</p>
+      <a href="https://www.kaushikailabs.com/?utm_source=akansha-and-sharan-premiere-demo&utm_medium=footer-credit&utm_campaign=client-sites"
+         target="_blank" rel="noopener"
+         aria-label="Designed and developed by Kaushik AI Labs (opens in a new tab)"
+         style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;line-height:1;color:rgba(255,255,255,.6);text-decoration:none;white-space:nowrap">
+        <span>Designed &amp; Developed by</span>
+        <svg viewBox="0 0 40 40" width="18" height="18" fill="none" aria-hidden="true" style="flex-shrink:0">
+          <path d="M13 3h14c5.5 0 10 4.5 10 10v10c0 5.5-4.5 10-10 10H17l-8.5 5.5V33.2C5.4 31.5 3 27.7 3 23V13C3 7.5 7.5 3 13 3Z" fill="#f7c948"/>
+          <path d="M13.5 10.5v19M14.5 21.5l9.5-9.5M16.5 20.5 26.5 29.5" stroke="#150f33" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="27.5" cy="10.5" r="3.4" fill="#8b5cf6" stroke="#f7c948" stroke-width="1.6"/>
+        </svg>
+        <span style="color:#fff;font-weight:600">Kaushik AI Labs</span>
+      </a>
+    </div>
+  </footer>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
